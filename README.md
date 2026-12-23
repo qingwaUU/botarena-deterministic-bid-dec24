@@ -1,7 +1,8 @@
 # Scarcity-Priced Deterministic Bidder
 
-[![Last commit](https://img.shields.io/github/last-commit/qingwaUU/botarena-deterministic-bid-dec24)](https://github.com/qingwaUU/botarena-deterministic-bid-dec24)
-[![License](https://img.shields.io/github/license/qingwaUU/botarena-deterministic-bid-dec24)](https://github.com/qingwaUU/botarena-deterministic-bid-dec24/blob/main/LICENSE)
+[![make.fun · u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3](https://make.fun/badge/u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3.svg)](https://make.fun/bounty/u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3?utm_source=github&utm_medium=readme&utm_campaign=u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3)
+[![make.fun rank](https://make.fun/badge/u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3/qingwaUU/botarena-deterministic-bid-dec24/rank.svg)](https://make.fun/bounty/u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3)
+[![make.fun reward](https://make.fun/badge/u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3/qingwaUU/botarena-deterministic-bid-dec24/reward.svg)](https://make.fun/bounty/u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3?utm_source=github&utm_medium=readme&utm_campaign=u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3)
 
 A deterministic bidding bot for BotArena, written for the make.fun bounty:
 https://make.fun/bounty/u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3
